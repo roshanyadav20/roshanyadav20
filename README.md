@@ -19,9 +19,9 @@ ________________________________________________________________________________
 ## 📚 Learning Source
 
 - 🎓 **Course**: Data Science/ML with AI
-- 🌐 **Platform**: [https://kodetocareer.com]
-- 👨‍🏫 **Instructor**: [Mehak Rana]
-- 💻 **Learning Mode**: Online Learning
+- 🌐 **Platform**: YouTube 
+- 👨‍🏫 **Instructor**: [Mohit Decodes]
+- 💻 **Learning Mode**: Online Learning 
 ____________________________________________________________________________________________________________________________________
 ## 🎯 Career Goals
 
